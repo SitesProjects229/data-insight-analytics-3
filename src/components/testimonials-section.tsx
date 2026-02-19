@@ -3,25 +3,25 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 
 const testimonials = [
   {
-    name: "Елена Родригес",
-    role: "Директор по нейронауке, Quantum Dynamics",
-    avatar: "/professional-woman-scientist.png",
-    content:
-      "SynapseAI изменил наш подход к нейрореабилитации. Результаты пациентов улучшились на 340% после внедрения.",
-  },
-  {
-    name: "Маркус Уильямс",
-    role: "Руководитель исследований, Stellar Analytics",
+    name: "Алексей Морозов",
+    role: "Криптотрейдер, 3 года опыта",
     avatar: "/cybersecurity-expert-man.jpg",
     content:
-      "Точность и протоколы безопасности не имеют аналогов. Мы значительно ускорили клинические испытания с платформой SynapseAI.",
+      "Перешёл на АФ с другой биржи — разница колоссальная. Сигналы точные, интерфейс удобный, комиссии ниже. За полгода вышел в стабильный плюс.",
   },
   {
-    name: "Анна Ковальски",
-    role: "Вице-президент по разработке, Nova Industries",
+    name: "Мария Соколова",
+    role: "Инвестор, портфель $50K+",
+    avatar: "/professional-woman-scientist.png",
+    content:
+      "Начинала с нуля в крипте, копитрейдинг очень помог. Просто выбрала топ-трейдера и за 3 месяца увеличила депозит на 40%.",
+  },
+  {
+    name: "Дмитрий Ли",
+    role: "Дейтрейдер, фьючерсы",
     avatar: "/asian-woman-tech-developer.jpg",
     content:
-      "Интеграция прошла безупречно. Адаптивные алгоритмы понимают намерения пользователя лучше любой системы, что мы тестировали.",
+      "Скорость исполнения ордеров на высоте. Фьючерсы работают стабильно даже в моменты высокой волатильности. Рекомендую.",
   },
 ]
 
@@ -30,9 +30,9 @@ export function TestimonialsSection() {
     <section className="py-24 px-6 bg-card">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-card-foreground mb-4 font-sans">Нам доверяют лидеры</h2>
+          <h2 className="text-4xl font-bold text-card-foreground mb-4 font-sans">Трейдеры выбирают АФ</h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Что говорят лидеры индустрии о нашей революционной технологии
+            Отзывы реальных пользователей нашей платформы
           </p>
         </div>
 

@@ -3,40 +3,40 @@ import { Badge } from "@/components/ui/badge"
 
 const features = [
   {
-    title: "Адаптивная нейрообработка",
-    description: "Самооптимизирующиеся алгоритмы, которые обучаются на нейронных паттернах и улучшают интерпретацию сигналов.",
-    icon: "brain",
+    title: "Аналитика в реальном времени",
+    description: "Отслеживайте движения рынка, объёмы торгов и ценовые тренды криптовалют в режиме реального времени.",
+    icon: "chart",
+    badge: "Live",
+  },
+  {
+    title: "Безопасность средств",
+    description: "Многоуровневая защита аккаунта, холодное хранение и двухфакторная аутентификация для ваших активов.",
+    icon: "lock",
+    badge: "Защита",
+  },
+  {
+    title: "Торговые сигналы",
+    description: "Умные алгоритмы анализируют рынок и отправляют точные сигналы на вход и выход из сделок.",
+    icon: "signal",
     badge: "ИИ",
   },
   {
-    title: "Медицинская защита",
-    description: "Шифрование по стандартам FDA со сквозной защитой конфиденциальных нейронных данных.",
-    icon: "lock",
-    badge: "Сертификат",
-  },
-  {
-    title: "Интуитивное управление",
-    description: "Естественная трансляция мыслей в действия с откликом менее миллисекунды и точностью 99,7%.",
-    icon: "globe",
-    badge: "Точность",
-  },
-  {
-    title: "Предиктивная калибровка",
-    description: "ML-модели, которые предугадывают намерения пользователя и оптимизируют нейронные пути.",
+    title: "Мгновенные сделки",
+    description: "Исполнение ордеров за миллисекунды. Минимальные спреды и комиссии на всех торговых парах.",
     icon: "zap",
-    badge: "Умный",
+    badge: "Скорость",
   },
   {
-    title: "Биометрическая интеграция",
-    description: "Бесшовная синхронизация с мониторингом жизненных показателей для контроля здоровья.",
-    icon: "link",
-    badge: "Связь",
+    title: "Портфельный трекер",
+    description: "Полная картина ваших активов: балансы, PnL, история сделок и распределение по монетам.",
+    icon: "portfolio",
+    badge: "Контроль",
   },
   {
-    title: "Поддержка XR",
-    description: "Нативная совместимость с AR/VR-средами для терапевтических и рабочих приложений.",
-    icon: "target",
-    badge: "XR Ready",
+    title: "Обучение трейдингу",
+    description: "Видеоуроки, гайды и демо-счёт для новичков. Начните торговать без риска потери средств.",
+    icon: "learn",
+    badge: "Старт",
   },
 ]
 
@@ -45,9 +45,9 @@ export function FeaturesSection() {
     <section className="py-24 px-6 bg-background">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-foreground mb-4 font-sans">Возможности нового поколения</h2>
+          <h2 className="text-4xl font-bold text-foreground mb-4 font-sans">Всё для успешного трейдинга</h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Почувствуйте будущее с технологиями, которые переопределяют возможное
+            Инструменты, которые дают преимущество на крипторынке
           </p>
         </div>
 
@@ -61,12 +61,12 @@ export function FeaturesSection() {
               <CardHeader>
                 <div className="flex items-center justify-between mb-2">
                   <span className="text-3xl">
-                    {feature.icon === "brain" && "&#129504;"}
-                    {feature.icon === "lock" && "&#128274;"}
-                    {feature.icon === "globe" && "&#127760;"}
-                    {feature.icon === "zap" && "&#9889;"}
-                    {feature.icon === "link" && "&#128279;"}
-                    {feature.icon === "target" && "&#127919;"}
+                    {feature.icon === "chart" && "📊"}
+                    {feature.icon === "lock" && "🔐"}
+                    {feature.icon === "signal" && "📡"}
+                    {feature.icon === "zap" && "⚡"}
+                    {feature.icon === "portfolio" && "💼"}
+                    {feature.icon === "learn" && "🎓"}
                   </span>
                   <Badge variant="secondary" className="bg-accent text-accent-foreground">
                     {feature.badge}
